@@ -28,8 +28,8 @@ npm run dev
 ## Environment
 
 ```bash
-NEXT_PUBLIC_SUPABASE_URL=https://unxdkpqzxzlkslzukfdz.supabase.co
-NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=sb_publishable_1fhsxwr6aC3S9zpAggjX9Q_9qzUmfks
+NEXT_PUBLIC_SUPABASE_URL=
+NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=
 DEMO_ADMIN_EMAIL=admin@example.com
 DEMO_ADMIN_PASSWORD=ChangeMe123!
 ```
